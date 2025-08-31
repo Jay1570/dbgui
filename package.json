@@ -1,0 +1,17 @@
+{
+    "name": "webdb",
+    "private": true,
+    "workspaces": [
+        "apps/*",
+        "packages/*"
+    ],
+    "scripts": {
+        "dev:server": "npm run dev -w @webdb/server",
+        "dev:web": "npm run dev -w @webdb/web",
+        "dev": "npm run dev:server & npm run dev:web"
+    },
+    "dependencies": {
+        "react": "^19.1.1",
+        "react-dom": "^19.1.1"
+    }
+}
